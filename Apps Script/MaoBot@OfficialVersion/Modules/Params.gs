@@ -3,7 +3,7 @@
  * 
  * 需手动补全的参数 EXECID 、 BOTID 、KingId 、botIdAlone
  * 
- * 用于预定义XiaoMaoBot所需参数
+ * 用于预定义CoonXBot所需参数
  */
 
 /**
@@ -75,7 +75,7 @@ var returnHtmlReply = {
   dfa: {},
 };
 //关键字排除
-var outsideWord = ["微信公众号『小帽集团』", "资源仓库", "@Xiao_MaoMao_bot"];
+var outsideWord = ["微信公众号『小帽集团』", "资源仓库", "@CoonXBot"];
 // api key
 var commandWord = [
   { api: "/tq", apiId: 0 },

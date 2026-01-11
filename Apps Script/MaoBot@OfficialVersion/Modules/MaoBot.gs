@@ -295,12 +295,12 @@ const processData = (userMessage) => {
     method: "sendMessage",
     chat_id: messageUserID,
     text:
-      "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+      "<b>🕹 来自CoonXBot的消息：</b>" +
       "\n" +
       "\n" +
       "<b>呜呜呜，此类型 " +
       messageNoType +
-      " 暂无法处理，XiaoMaoBot正在逐步升级中！可加入XiaoMao群聊咨询解决。</b>",
+      " 暂无法处理，CoonXBot正在逐步升级中！可加入XiaoMao群聊咨询解决。</b>",
     reply_to_message_id: messageReplyID,
     parse_mode: "HTML",
     reply_markup: JSON.stringify(keyboardFollowParams),
@@ -316,7 +316,7 @@ const processData = (userMessage) => {
     let photoList = userMessage.message.photo;
     if (photoList.length) {
       let photoText =
-        "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+        "<b>🕹 来自CoonXBot的消息：</b>" +
         "\n" +
         "\n" +
         `识别到图片存储指令，图片文件ID是\n\n<code>${
@@ -336,7 +336,7 @@ const processData = (userMessage) => {
   ) {
     let videoObj = userMessage.message.video;
     let videoText =
-      "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+      "<b>🕹 来自CoonXBot的消息：</b>" +
       "\n" +
       "\n" +
       `识别到视频存储指令，视频文件ID是\n\n<code>${videoObj.file_id}</code>`;
@@ -363,7 +363,7 @@ const processData = (userMessage) => {
       });
 
       let callbackText =
-        "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+        "<b>🕹 来自CoonXBot的消息：</b>" +
         "\n" +
         "\n" +
         "<b>✅微信公众号『小帽集团』，欢迎您的关注！记得点赞收藏哟～</b>" +
@@ -409,7 +409,7 @@ const processData = (userMessage) => {
     } catch (e) {}
 
     let welcomeMessage =
-      "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+      "<b>🕹 来自CoonXBot的消息：</b>" +
       "\n" +
       "\n" +
       "<b>👏👏👏 热烈欢迎小伙伴 </b> " +
@@ -417,7 +417,7 @@ const processData = (userMessage) => {
       "<b> 的到来，入群不能水经验，但可以求罩！</b>";
 
     let leftMessage =
-      "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+      "<b>🕹 来自CoonXBot的消息：</b>" +
       "\n" +
       "\n" +
       "<b>😩😩😩 幺儿啊 </b> " +
@@ -429,7 +429,6 @@ const processData = (userMessage) => {
       chat_id: newMemberChatId,
       text: MESSAGETYPE == 2 ? welcomeMessage : leftMessage,
       parse_mode: "HTML",
-      reply_markup: JSON.stringify(keyboardFollowParams),
       disable_web_page_preview: true,
     };
     payload = newMemberPayload;
@@ -444,7 +443,7 @@ const processData = (userMessage) => {
       if (dealMessage.htmlReply) {
         let HTML_REPLY =
           dealMessage.htmlReply == "getTgId"
-            ? "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+            ? "<b>🕹 来自CoonXBot的消息：</b>" +
               "\n" +
               "\n" +
               "你的Tg_Chat_ID ： " +
@@ -462,7 +461,7 @@ const processData = (userMessage) => {
               method: "sendMediaGroup",
               chat_id: messageUserID,
               media: HTML_REPLY.replace(
-                "<b>🕹 来自XiaoMaoBot的消息：</b>\n\n",
+                "<b>🕹 来自CoonXBot的消息：</b>\n\n",
                 ""
               ),
             };
@@ -520,7 +519,7 @@ const processData = (userMessage) => {
           user_id: userMessage.message.from.id.toString(),
         };
         let htmlReply =
-          "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+          "<b>🕹 来自CoonXBot的消息：</b>" +
           "\n" +
           "\n" +
           "<b>拦截到</b> " +
@@ -654,15 +653,15 @@ const processReplyWord = (key, useId, userJson) => {
   getCacheData();
   //未匹配的关键字回复
   let htmlReply =
-    "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+    "<b>🕹 来自CoonXBot的消息：</b>" +
     "\n" +
     "\n" +
     "<b>呜呜呜，关键字</b> " +
-    key.replace("@Xiao_MaoMao_bot", "") +
+    key.replace("@CoonXBot", "") +
     "<b> 匹配失败，XiaoMao已采集，正在抓紧学习！</b>";
   if (outsideWord.findIndex((i) => key == i) != -1) {
     htmlReply =
-      "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+      "<b>🕹 来自CoonXBot的消息：</b>" +
       "\n" +
       "\n" +
       "<b>✅微信公众号『小帽集团』，欢迎您的关注！记得点赞收藏哟～</b>" +
@@ -684,7 +683,7 @@ const processReplyWord = (key, useId, userJson) => {
         case 0:
           apiReply(useId, userJson);
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+            "<b>🕹 来自CoonXBot的消息：</b>" +
             "\n" +
             "\n" +
             getWeatherApi(getString(key, isApi(commandWord, key).api));
@@ -693,7 +692,7 @@ const processReplyWord = (key, useId, userJson) => {
         case 1:
           apiReply(useId, userJson);
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+            "<b>🕹 来自CoonXBot的消息：</b>" +
             "\n" +
             "\n" +
             getLinkShort(getString(key, isApi(commandWord, key).api));
@@ -702,13 +701,13 @@ const processReplyWord = (key, useId, userJson) => {
         case 2:
           apiReply(useId, userJson);
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" + "\n" + "\n" + getMusic();
+            "<b>🕹 来自CoonXBot的消息：</b>" + "\n" + "\n" + getMusic();
           returnHtmlReply.state = true;
           break;
         case 3:
           apiReply(useId, userJson);
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+            "<b>🕹 来自CoonXBot的消息：</b>" +
             "\n" +
             "\n" +
             getPhoneWhere(getString(key, isApi(commandWord, key).api));
@@ -717,7 +716,7 @@ const processReplyWord = (key, useId, userJson) => {
         case 4:
           apiReply(useId, userJson);
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+            "<b>🕹 来自CoonXBot的消息：</b>" +
             "\n" +
             "\n" +
             getTianGou(getString(key, isApi(commandWord, key).api));
@@ -726,7 +725,7 @@ const processReplyWord = (key, useId, userJson) => {
         case 5:
           apiReply(useId, userJson);
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+            "<b>🕹 来自CoonXBot的消息：</b>" +
             "\n" +
             "\n" +
             getDuJiTang(getString(key, isApi(commandWord, key).api));
@@ -735,7 +734,7 @@ const processReplyWord = (key, useId, userJson) => {
         case 6:
           apiReply(useId, userJson);
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+            "<b>🕹 来自CoonXBot的消息：</b>" +
             "\n" +
             "\n" +
             getVideo(getString(key, isApi(commandWord, key).api));
@@ -745,13 +744,13 @@ const processReplyWord = (key, useId, userJson) => {
         case 7:
           apiReply(useId, userJson);
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" + "\n" + "\n" + getYiYan();
+            "<b>🕹 来自CoonXBot的消息：</b>" + "\n" + "\n" + getYiYan();
           returnHtmlReply.state = true;
           break;
         case 8:
           apiReply(useId, userJson);
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+            "<b>🕹 来自CoonXBot的消息：</b>" +
             "\n" +
             "\n" +
             getHelloBot(getString(key, isApi(commandWord, key).api));
@@ -760,7 +759,7 @@ const processReplyWord = (key, useId, userJson) => {
         case 9:
           apiReply(useId, userJson);
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+            "<b>🕹 来自CoonXBot的消息：</b>" +
             "\n" +
             "\n" +
             getChatBot(getString(key, isApi(commandWord, key).api));
@@ -772,10 +771,10 @@ const processReplyWord = (key, useId, userJson) => {
           break;
         case 11:
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+            "<b>🕹 来自CoonXBot的消息：</b>" +
             "\n" +
             "\n" +
-            "Hello,我是 XiaoMao机器人,很高兴认识您！我能较出色的完成以下功能：" +
+            "Hello,我是 CoonXBot,很高兴认识您！我能较出色的完成以下功能：" +
             "\n" +
             "\n" +
             "❶ 超级群管功能（/manage）" +
@@ -802,7 +801,7 @@ const processReplyWord = (key, useId, userJson) => {
         case 12:
           apiReply(useId, userJson);
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+            "<b>🕹 来自CoonXBot的消息：</b>" +
             "\n" +
             "\n" +
             getLanLink(getString(key, isApi(commandWord, key).api));
@@ -811,7 +810,7 @@ const processReplyWord = (key, useId, userJson) => {
         case 13:
           apiReply(useId, userJson);
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+            "<b>🕹 来自CoonXBot的消息：</b>" +
             "\n" +
             "\n" +
             getSao(getString(key, isApi(commandWord, key).api));
@@ -819,7 +818,7 @@ const processReplyWord = (key, useId, userJson) => {
           break;
         case 14:
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+            "<b>🕹 来自CoonXBot的消息：</b>" +
             "\n" +
             "\n" +
             getReply(userJson);
@@ -827,7 +826,7 @@ const processReplyWord = (key, useId, userJson) => {
           break;
         case 15:
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+            "<b>🕹 来自CoonXBot的消息：</b>" +
             "\n" +
             "\n" +
             getBanUser(userJson);
@@ -835,7 +834,7 @@ const processReplyWord = (key, useId, userJson) => {
           break;
         case 16:
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+            "<b>🕹 来自CoonXBot的消息：</b>" +
             "\n" +
             "\n" +
             getUnBanUser(userJson);
@@ -843,7 +842,7 @@ const processReplyWord = (key, useId, userJson) => {
           break;
         case 17:
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+            "<b>🕹 来自CoonXBot的消息：</b>" +
             "\n" +
             "\n" +
             getRestrictUser(userJson);
@@ -852,7 +851,7 @@ const processReplyWord = (key, useId, userJson) => {
         case 18:
           apiReply(useId, userJson);
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+            "<b>🕹 来自CoonXBot的消息：</b>" +
             "\n" +
             "\n" +
             getHotList(getString(key, isApi(commandWord, key).api));
@@ -861,7 +860,7 @@ const processReplyWord = (key, useId, userJson) => {
         case 19:
           apiReply(useId, userJson);
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+            "<b>🕹 来自CoonXBot的消息：</b>" +
             "\n" +
             "\n" +
             getDouBan(getString(key, isApi(commandWord, key).api));
@@ -870,7 +869,7 @@ const processReplyWord = (key, useId, userJson) => {
         case 20:
           apiReply(useId, userJson);
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+            "<b>🕹 来自CoonXBot的消息：</b>" +
             "\n" +
             "\n" +
             getHoroscopeList(getString(key, isApi(commandWord, key).api));
@@ -878,7 +877,7 @@ const processReplyWord = (key, useId, userJson) => {
           break;
         case 21:
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+            "<b>🕹 来自CoonXBot的消息：</b>" +
             "\n" +
             "\n" +
             getChatterboxUser(useId, userJson);
@@ -886,7 +885,7 @@ const processReplyWord = (key, useId, userJson) => {
           break;
         case 22:
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+            "<b>🕹 来自CoonXBot的消息：</b>" +
             "\n" +
             "\n" +
             setBanOrSensitiveWords(userJson, "ban");
@@ -894,7 +893,7 @@ const processReplyWord = (key, useId, userJson) => {
           break;
         case 23:
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+            "<b>🕹 来自CoonXBot的消息：</b>" +
             "\n" +
             "\n" +
             setBanOrSensitiveWords(userJson, "sensitive");
@@ -902,7 +901,7 @@ const processReplyWord = (key, useId, userJson) => {
           break;
         case 24:
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+            "<b>🕹 来自CoonXBot的消息：</b>" +
             "\n" +
             "\n" +
             releaseUser(userJson, getString(key, isApi(commandWord, key).api));
@@ -919,7 +918,7 @@ const processReplyWord = (key, useId, userJson) => {
           item.keyword.forEach((element) => {
             if (key.indexOf(element) != -1) {
               htmlReply =
-                "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+                "<b>🕹 来自CoonXBot的消息：</b>" +
                 "\n" +
                 "\n" +
                 item.replyWord;
@@ -941,7 +940,7 @@ const processReplyWord = (key, useId, userJson) => {
           userJson.reply_to_message.from.id == botIdAlone
         ) {
           htmlReply =
-            "<b>🕹 来自XiaoMaoBot的消息：</b>" + "\n" + "\n" + getHelloBot(key);
+            "<b>🕹 来自CoonXBot的消息：</b>" + "\n" + "\n" + getHelloBot(key);
           returnHtmlReply.state = true;
         }
       } catch (e) {}
@@ -1017,7 +1016,7 @@ const pushDataToKing = (key) => {
     "<b>🍄🍄🍄🍄🍄🍄🍄🍄🍄🍄🍄🍄🍄🍄</b>" +
     "\n" +
     "\n" +
-    "<b>XiaoMaoBot捕捉到用户讯息</b>" +
+    "<b>CoonXBot捕捉到用户讯息</b>" +
     "\n" +
     "\n" +
     "<b>📝 简要内容：</b>" +
