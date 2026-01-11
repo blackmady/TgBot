@@ -114,7 +114,7 @@ const getUnBanUser = (userJson) => {
   }
   if (getPermissionList(userJson).indexOf(userJson.from.id.toString()) == -1) {
     returnText =
-      "Bot用户封禁功能仅开放于Bot管理者，请拉取最新版XiaoMaoBot代码部署后再试吧！";
+      "Bot用户封禁功能仅开放于Bot管理者，请拉取最新版CoonXBot代码部署后再试吧！";
     return returnText;
   } else if (PermissionRelease && userJson.chat.type == "supergroup") {
     let payloadPostData = {
@@ -134,7 +134,7 @@ const getUnBanUser = (userJson) => {
       method: "sendMessage",
       chat_id: userJson.reply_to_message.chat.id.toString(),
       text:
-        "<b>📣来自XiaoMaoBot管理员的操作提醒</b>" +
+        "<b>📣来自CoonXBot管理员的操作提醒</b>" +
         "\n" +
         "\n" +
         "\n" +
@@ -143,8 +143,7 @@ const getUnBanUser = (userJson) => {
         "\n" +
         "<b>" +
         payloadPostData.user_id +
-        "您已被XiaoMao管理员解除封禁，注意不要再次违规哟，" +
-        "<a href='https://t.me/hSuMjrQppKE5MWU9'> XiaoMao群聊 点击加入 </a>" +
+        " 您已被管理员解除封禁，注意不要再次违规哟。" +
         "</b>" +
         "\n" +
         "\n" +
@@ -165,11 +164,11 @@ const getUnBanUser = (userJson) => {
   } else if (userJson.chat.type == "private") {
     if (!userJson.hasOwnProperty("reply_to_message")) {
       returnText =
-        "未找到引用消息内容，Bot用户封禁功能需要开启私人消息推送服务，请于 <a href='https://github.com/xiaomaoJT/TgBot'><b>XiaoMao_TgBot仓库 👈</b></a> 中查看开启及使用方式。";
+        "未找到引用消息内容，Bot用户封禁功能需要开启私人消息推送服务。请先开启私人消息推送服务，并确保脚本已正确部署。";
       return returnText;
     } else {
       if (
-        userJson.reply_to_message.from.username != "Xiao_MaoMao_bot" &&
+        userJson.reply_to_message.from.username != "CoonXBot" &&
         userJson.reply_to_message.from.is_bot != true &&
         userJson.chat.type == "private"
       ) {
@@ -222,7 +221,7 @@ const getUnBanUser = (userJson) => {
               method: "sendMessage",
               chat_id: sub2__Text.toString(),
               text:
-                "<b>📣来自XiaoMaoBot管理员的操作提醒</b>" +
+                "<b>📣来自CoonXBot管理员的操作提醒</b>" +
                 "\n" +
                 "\n" +
                 "\n" +
@@ -231,8 +230,7 @@ const getUnBanUser = (userJson) => {
                 "\n" +
                 "<b>" +
                 payloadPostData.user_id +
-                "您已被XiaoMao管理员解除封禁，注意不要再次违规哟，" +
-                "<a href='https://t.me/hSuMjrQppKE5MWU9'> XiaoMao群聊 点击加入 </a>" +
+                " 您已被管理员解除封禁，注意不要再次违规哟。" +
                 "</b>" +
                 "\n" +
                 "\n" +
@@ -257,9 +255,7 @@ const getUnBanUser = (userJson) => {
         } catch (e) {
           returnText =
             "出错了，请将以下错误码反馈给" +
-            "<a href='https://t.me/Xiao_MaoMao_bot'> XiaoMao机器人 </a>" +
-            "或" +
-            "<a href='https://t.me/hSuMjrQppKE5MWU9'>XiaoMao群聊管理员</a>" +
+            "<a href='https://t.me/CoonXBot'> CoonXBot </a>" +
             "\n\n" +
             e;
           return returnText;
@@ -281,7 +277,7 @@ const releaseUser = (userJson, userId) => {
   }
   if (getPermissionList(userJson).indexOf(userJson.from.id.toString()) == -1) {
     returnText =
-      "Bot用户解禁功能仅开放于Bot管理者，请拉取最新版XiaoMaoBot代码部署后再试吧！";
+      "Bot用户解禁功能仅开放于Bot管理者，请拉取最新版CoonXBot代码部署后再试吧！";
     return returnText;
   } else if (PermissionRelease && userJson.chat.type == "supergroup") {
     let payloadPostData = {
@@ -301,7 +297,7 @@ const releaseUser = (userJson, userId) => {
       method: "sendMessage",
       chat_id: userJson.chat.id.toString(),
       text:
-        "<b>📣来自XiaoMaoBot管理员的操作提醒</b>" +
+        "<b>📣来自CoonXBot管理员的操作提醒</b>" +
         "\n" +
         "\n" +
         "\n" +
@@ -310,8 +306,7 @@ const releaseUser = (userJson, userId) => {
         "\n" +
         "<b>" +
         payloadPostData.user_id +
-        "您已被XiaoMao管理员解除封禁，注意不要再次违规哟，" +
-        "<a href='https://t.me/hSuMjrQppKE5MWU9'> XiaoMao群聊 点击加入 </a>" +
+        " 您已被管理员解除封禁，注意不要再次违规哟。" +
         "</b>" +
         "\n" +
         "\n" +
@@ -347,7 +342,7 @@ const getBanUser = (userJson) => {
 
   if (getPermissionList(userJson).indexOf(userJson.from.id.toString()) == -1) {
     returnText =
-      "Bot用户封禁功能仅开放于Bot管理者，请拉取最新版XiaoMaoBot代码部署后再试吧！";
+      "Bot用户封禁功能仅开放于Bot管理者，请拉取最新版CoonXBot代码部署后再试吧！";
     return returnText;
   } else if (PermissionRelease && userJson.chat.type == "supergroup") {
     let payloadPostData = {
@@ -368,7 +363,7 @@ const getBanUser = (userJson) => {
       method: "sendMessage",
       chat_id: userJson.reply_to_message.chat.id.toString(),
       text:
-        "<b>📣来自XiaoMaoBot管理员的违规提醒</b>" +
+        "<b>📣来自CoonXBot管理员的违规提醒</b>" +
         "\n" +
         "\n" +
         "<b>===========================</b>" +
@@ -379,7 +374,7 @@ const getBanUser = (userJson) => {
         " 因存在违规行为，您已被管理员封禁（封禁时长：" +
         (timeFrame ? timeFrame : "永久") +
         "），申诉请私聊" +
-        "<a href='https://t.me/Xiao_MaoMao_bot'> XiaoMao机器人 </a>" +
+        "<a href='https://t.me/CoonXBot'> CoonXBot </a>" +
         "</b>" +
         "\n" +
         "\n" +
@@ -401,11 +396,11 @@ const getBanUser = (userJson) => {
   } else if (userJson.chat.type == "private") {
     if (!userJson.hasOwnProperty("reply_to_message")) {
       returnText =
-        "未找到引用消息内容，Bot用户封禁功能需要开启私人消息推送服务，请于 <a href='https://github.com/xiaomaoJT/TgBot'><b>XiaoMao_TgBot仓库 👈</b></a> 中查看开启及使用方式。";
+        "未找到引用消息内容，Bot用户封禁功能需要开启私人消息推送服务。请先开启私人消息推送服务，并确保脚本已正确部署。";
       return returnText;
     } else {
       if (
-        userJson.reply_to_message.from.username != "Xiao_MaoMao_bot" &&
+        userJson.reply_to_message.from.username != "CoonXBot" &&
         userJson.reply_to_message.from.is_bot != true &&
         userJson.chat.type == "private"
       ) {
@@ -458,7 +453,7 @@ const getBanUser = (userJson) => {
               method: "sendMessage",
               chat_id: sub2__Text.toString(),
               text:
-                "<b>📣来自XiaoMaoBot管理员的违规提醒</b>" +
+                "<b>📣来自CoonXBot管理员的违规提醒</b>" +
                 "\n" +
                 "\n" +
                 "<b>===========================</b>" +
@@ -469,7 +464,7 @@ const getBanUser = (userJson) => {
                 " 因存在违规行为，您已被管理员封禁（封禁时长：" +
                 (timeFrame ? timeFrame : "永久") +
                 "），申诉请私聊" +
-                "<a href='https://t.me/Xiao_MaoMao_bot'> XiaoMao机器人 </a>" +
+                "<a href='https://t.me/CoonXBot'> CoonXBot </a>" +
                 "</b>" +
                 "\n" +
                 "\n" +
@@ -494,9 +489,7 @@ const getBanUser = (userJson) => {
         } catch (e) {
           returnText =
             "出错了，请将以下错误码反馈给" +
-            "<a href='https://t.me/Xiao_MaoMao_bot'> XiaoMao机器人 </a>" +
-            "或" +
-            "<a href='https://t.me/hSuMjrQppKE5MWU9'>XiaoMao群聊管理员</a>" +
+            "<a href='https://t.me/CoonXBot'> CoonXBot </a>" +
             "\n\n" +
             e;
           return returnText;
@@ -535,7 +528,7 @@ const getRestrictUser = (userJson) => {
   let timeFrame = userJson.text.replace("/restrict", "") || "";
   if (getPermissionList(userJson).indexOf(userJson.from.id.toString()) == -1) {
     returnText =
-      "Bot用户限制功能仅开放于Bot管理者，请拉取最新版XiaoMaoBot代码部署后再试吧！";
+      "Bot用户限制功能仅开放于Bot管理者，请拉取最新版CoonXBot代码部署后再试吧！";
     return returnText;
   } else if (PermissionRelease && userJson.chat.type == "supergroup") {
     let payloadPostData = {
@@ -556,7 +549,7 @@ const getRestrictUser = (userJson) => {
       method: "sendMessage",
       chat_id: userJson.reply_to_message.chat.id.toString(),
       text:
-        "<b>📣来自XiaoMaoBot管理员的违规提醒</b>" +
+        "<b>📣来自CoonXBot管理员的违规提醒</b>" +
         "\n" +
         "\n" +
         "<b>===========================</b>" +
@@ -567,7 +560,7 @@ const getRestrictUser = (userJson) => {
         " 因存在违规行为，您已被管理员限制聊天（限制时长：" +
         (timeFrame ? timeFrame : "永久") +
         "），申诉请私聊" +
-        "<a href='https://t.me/Xiao_MaoMao_bot'> XiaoMao机器人 </a>" +
+        "<a href='https://t.me/CoonXBot'> CoonXBot </a>" +
         "</b>" +
         "\n" +
         "\n" +
@@ -589,11 +582,11 @@ const getRestrictUser = (userJson) => {
   } else if (userJson.chat.type == "private") {
     if (!userJson.hasOwnProperty("reply_to_message")) {
       returnText =
-        "未找到引用消息内容，Bot用户限制功能需要开启私人消息推送服务，请于 <a href='https://github.com/xiaomaoJT/TgBot'><b>XiaoMao_TgBot仓库 👈</b></a> 中查看开启及使用方式。";
+        "未找到引用消息内容，Bot用户限制功能需要开启私人消息推送服务。请先开启私人消息推送服务，并确保脚本已正确部署。";
       return returnText;
     } else {
       if (
-        userJson.reply_to_message.from.username != "Xiao_MaoMao_bot" &&
+        userJson.reply_to_message.from.username != "CoonXBot" &&
         userJson.reply_to_message.from.is_bot != true &&
         userJson.chat.type == "private"
       ) {
@@ -647,7 +640,7 @@ const getRestrictUser = (userJson) => {
               method: "sendMessage",
               chat_id: sub2__Text.toString(),
               text:
-                "<b>📣来自XiaoMaoBot管理员的违规提醒</b>" +
+                "<b>📣来自CoonXBot管理员的违规提醒</b>" +
                 "\n" +
                 "\n" +
                 "<b>===========================</b>" +
@@ -658,7 +651,7 @@ const getRestrictUser = (userJson) => {
                 " 因存在违规行为，您已被管理员限制聊天（限制时长：" +
                 (timeFrame ? timeFrame : "永久") +
                 "），申诉请私聊" +
-                "<a href='https://t.me/Xiao_MaoMao_bot'> XiaoMao机器人 </a>" +
+                "<a href='https://t.me/CoonXBot'> CoonXBot </a>" +
                 "</b>" +
                 "\n" +
                 "\n" +
@@ -683,9 +676,7 @@ const getRestrictUser = (userJson) => {
         } catch (e) {
           returnText =
             "出错了，请将以下错误码反馈给" +
-            "<a href='https://t.me/Xiao_MaoMao_bot'> XiaoMao机器人 </a>" +
-            "或" +
-            "<a href='https://t.me/hSuMjrQppKE5MWU9'>XiaoMao群聊管理员</a>" +
+            "<a href='https://t.me/CoonXBot'> CoonXBot </a>" +
             "\n\n" +
             e;
           return returnText;
@@ -701,33 +692,22 @@ const getRestrictUser = (userJson) => {
  * @returns
  */
 const getReply = (userJson) => {
-  let followMessageKeyboard = [
-    [
-      { text: "✚ 频道", url: "https://t.me/xiaomaoJT" },
-      { text: "✚ 群聊", url: "https://t.me/hSuMjrQppKE5MWU9" },
-      { text: "✚ 脚本", url: "https://t.me/XiaoMaoScript" },
-    ],
-    [{ text: "✚ 微信公众号『小帽集团』 ✚", callback_data: "WXGROUP" }],
-  ];
-  let keyboardFollowParams = {
-    inline_keyboard: followMessageKeyboard,
-  };
   let returnText = userJson.text.replace("/reply", "") || "";
   if (
     userJson.hasOwnProperty("chat") &&
     userJson.from.id.toString() != KingId
   ) {
     returnText =
-      "Bot消息私聊功能仅开放于Bot主人，请拉取最新版XiaoMaoBot代码部署后再试吧！";
+      "Bot消息私聊功能仅开放于Bot主人，请拉取最新版CoonXBot代码部署后再试吧！";
     return returnText;
   } else {
     if (!userJson.hasOwnProperty("reply_to_message")) {
       returnText =
-        "未找到引用消息内容，Bot消息私聊功能需要开启私人消息推送服务，请于 <a href='https://github.com/xiaomaoJT/TgBot'><b>XiaoMao_TgBot仓库 👈</b></a> 中查看开启及使用方式。";
+        "未找到引用消息内容，Bot消息私聊功能需要开启私人消息推送服务。请先开启私人消息推送服务，并确保脚本已正确部署。";
       return returnText;
     } else {
       if (
-        userJson.reply_to_message.from.username != "Xiao_MaoMao_bot" &&
+        userJson.reply_to_message.from.username != "CoonXBot" &&
         userJson.reply_to_message.from.is_bot != true &&
         userJson.chat.type == "private"
       ) {
@@ -739,7 +719,7 @@ const getReply = (userJson) => {
             method: "sendMessage",
             chat_id: userJson.from.id.toString(),
             text:
-              "<b>📣来自XiaoMaoBot管理员的主动回复</b>" +
+              "<b>📣来自CoonXBot管理员的主动回复</b>" +
               "\n" +
               "\n" +
               "<b>===========================</b>" +
@@ -753,7 +733,6 @@ const getReply = (userJson) => {
               "<b>===========================</b>" +
               "\n",
             parse_mode: "HTML",
-            reply_markup: JSON.stringify(keyboardFollowParams),
             disable_web_page_preview: true,
           };
           if (userJson.reply_to_message.text.indexOf("来自[群聊]")) {
@@ -783,9 +762,7 @@ const getReply = (userJson) => {
           returnText =
             "出错了，消息发送失败！当前版本仅可用于回复文字消息，请注意检查回复内容及引用消息出处！" +
             "请将以下错误码反馈给" +
-            "<a href='https://t.me/Xiao_MaoMao_bot'> XiaoMao机器人 </a>" +
-            "或" +
-            "<a href='https://t.me/hSuMjrQppKE5MWU9'>XiaoMao群聊管理员</a>" +
+            "<a href='https://t.me/CoonXBot'> CoonXBot </a>" +
             "\n\n" +
             e;
           return returnText;

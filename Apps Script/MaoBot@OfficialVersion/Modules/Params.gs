@@ -3,7 +3,7 @@
  * 
  * 需手动补全的参数 EXECID 、 BOTID 、KingId 、botIdAlone
  * 
- * 用于预定义XiaoMaoBot所需参数
+ * 用于预定义CoonXBot所需参数
  */
 
 /**
@@ -75,7 +75,7 @@ var returnHtmlReply = {
   dfa: {},
 };
 //关键字排除
-var outsideWord = ["微信公众号『小帽集团』", "资源仓库", "@Xiao_MaoMao_bot"];
+var outsideWord = [];
 // api key
 var commandWord = [
   { api: "/tq", apiId: 0 },
@@ -113,19 +113,8 @@ var followKeyboard = [
   [{ text: "图文教程" }, { text: "脚本合集" }, { text: "广告拦截" }],
   [{ text: "接口查询" }, { text: "资源仓库" }, { text: "电报解禁" }],
 ];
-// 定义在线内联键盘
-var followMessageKeyboard = [
-  [
-    { text: "QX仓库", url: "https://github.com/xiaomaoJT/QxScript" },
-    { text: "Bot仓库", url: "https://github.com/xiaomaoJT/TgBot" },
-  ],
-  [
-    { text: "✚ 频道", url: "https://t.me/xiaomaoJT" },
-    { text: "✚ 群聊", url: "https://t.me/hSuMjrQppKE5MWU9" },
-    { text: "✚ 脚本", url: "https://t.me/XiaoMaoScript" },
-  ],
-  [{ text: "✚ 微信公众号『小帽集团』 ✚", callback_data: "WXGROUP" }],
-];
+// 定义在线内联键盘（已移除默认推广链接）
+var followMessageKeyboard = [];
 // 定义底部键盘
 var keyboardParams = {
   keyboard: followKeyboard,
@@ -139,37 +128,13 @@ var keyboardFollowParams = {
   inline_keyboard: followMessageKeyboard,
 };
 
-// 特别类
+// 特别类（已移除默认推广链接）
 var resourceWarehouseKeyboardFollowParams = {
-  inline_keyboard: [
-    [
-      { text: "QX仓库", url: "https://github.com/xiaomaoJT/QxScript" },
-      { text: "Bot仓库", url: "https://github.com/xiaomaoJT/TgBot" },
-    ],
-    [
-      { text: "Surge仓库", url: "https://github.com/xiaomaoJT/Surge" },
-      { text: "Loon仓库", url: "https://github.com/xiaomaoJT/Loon" },
-      { text: "Stash仓库", url: "https://github.com/xiaomaoJT/stash" },
-      { text: "Clash仓库", url: "https://github.com/xiaomaoJT/clash" },
-    ],
-    [
-      { text: "✚ 频道", url: "https://t.me/xiaomaoJT" },
-      { text: "✚ 群聊", url: "https://t.me/hSuMjrQppKE5MWU9" },
-      { text: "✚ 脚本", url: "https://t.me/XiaoMaoScript" },
-    ],
-    [{ text: "✚ 微信公众号『小帽集团』 ✚", callback_data: "WXGROUP" }],
-  ],
+  inline_keyboard: [],
 };
 
 // 群管类参数 --------------------------------
-let followMessageManageKeyboard = [
-  [
-    { text: "✚ 频道", url: "https://t.me/xiaomaoJT" },
-    { text: "✚ 群聊", url: "https://t.me/hSuMjrQppKE5MWU9" },
-    { text: "✚ 脚本", url: "https://t.me/XiaoMaoScript" },
-  ],
-  [{ text: "✚ 微信公众号『小帽集团』 ✚", callback_data: "WXGROUP" }],
-];
+let followMessageManageKeyboard = [];
 
 let keyboardFollowManageParams = {
   inline_keyboard: followMessageManageKeyboard,

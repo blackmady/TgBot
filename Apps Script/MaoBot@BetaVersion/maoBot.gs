@@ -2074,7 +2074,7 @@ function getUnBanUser(userJson) {
             "出错了，请将以下错误码反馈给" +
             "<a href='https://t.me/Xiao_MaoMao_bot'> XiaoMao机器人 </a>" +
             "或" +
-            "<a href='https://t.me/hSuMjrQppKE5MWU9'>XiaoMao群聊管理员</a>" +
+            "<a href='https://t.me/hSuMjrQppKE5MWU9'>群聊管理员</a>" +
             "\n\n" +
             e;
           return returnText;
@@ -2290,7 +2290,7 @@ function getBanUser(userJson) {
             "出错了，请将以下错误码反馈给" +
             "<a href='https://t.me/Xiao_MaoMao_bot'> XiaoMao机器人 </a>" +
             "或" +
-            "<a href='https://t.me/hSuMjrQppKE5MWU9'>XiaoMao群聊管理员</a>" +
+            "<a href='https://t.me/hSuMjrQppKE5MWU9'>群聊管理员</a>" +
             "\n\n" +
             e;
           return returnText;
@@ -2486,7 +2486,7 @@ function getRestrictUser(userJson) {
             "出错了，请将以下错误码反馈给" +
             "<a href='https://t.me/Xiao_MaoMao_bot'> XiaoMao机器人 </a>" +
             "或" +
-            "<a href='https://t.me/hSuMjrQppKE5MWU9'>XiaoMao群聊管理员</a>" +
+            "<a href='https://t.me/hSuMjrQppKE5MWU9'>群聊管理员</a>" +
             "\n\n" +
             e;
           return returnText;
@@ -2586,7 +2586,7 @@ function getReply(userJson) {
             "请将以下错误码反馈给" +
             "<a href='https://t.me/Xiao_MaoMao_bot'> XiaoMao机器人 </a>" +
             "或" +
-            "<a href='https://t.me/hSuMjrQppKE5MWU9'>XiaoMao群聊管理员</a>" +
+            "<a href='https://t.me/hSuMjrQppKE5MWU9'>群聊管理员</a>" +
             "\n\n" +
             e;
           return returnText;

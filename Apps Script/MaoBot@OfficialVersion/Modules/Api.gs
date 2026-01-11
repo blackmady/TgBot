@@ -12,7 +12,7 @@ const apiReply = (id, useJson) => {
     method: "sendMessage",
     chat_id: id,
     text:
-      "<b>🕹 来自XiaoMaoBot的消息：</b>" +
+      "<b>🕹 来自CoonXBot的消息：</b>" +
       "\n" +
       "\n" +
       "<b>您的查询指令已成功发送，本次查询过程中将受到运营商网络管制，若200s内无响应则此次通信将被异常终止，请稍后再试～</b>",
@@ -47,7 +47,7 @@ const getSao = () => {
       }
     );
     returnText =
-      "<b>以下数据来自韩小韩，由XiaoMao加工：</b>" +
+      "<b>以下数据来自韩小韩，由CoonXBot加工：</b>" +
       "\n" +
       "\n" +
       responseSao.getContentText();
@@ -78,7 +78,7 @@ const getLanLink = (link) => {
     );
     let jsonData = JSON.parse(responseLink.getContentText());
     returnText =
-      "<b>以下数据来自API Store，由XiaoMao加工：</b>" +
+      "<b>以下数据来自API Store，由CoonXBot加工：</b>" +
       "\n" +
       "\n" +
       "解析结果：" +
@@ -134,7 +134,7 @@ const getChatBot = (word) => {
     );
     let jsonData = JSON.parse(responseHelloBot.getContentText());
     returnText =
-      "<b>以下数据来自OpenAI&夏柔，由XiaoMao加工：</b>" +
+      "<b>以下数据来自OpenAI&夏柔，由CoonXBot加工：</b>" +
       "\n" +
       "\n" +
       "<pre><code class='language-python'>" +
@@ -176,7 +176,7 @@ const getHelloBot = (word) => {
     );
     let jsonData = JSON.parse(responseHelloBot.getContentText());
     returnText =
-      "<b>以下数据来自菲菲，由XiaoMao加工：</b>" +
+      "<b>以下数据来自菲菲，由CoonXBot加工：</b>" +
       "\n" +
       "\n" +
       jsonData.content;
@@ -196,7 +196,7 @@ const getVideo = () => {
     "http://tucdn.wpon.cn/api-girl/index.php?wpon=" +
     parseInt(Math.random() * 99999);
   returnText =
-    "<b>以下数据来自wpon，由XiaoMao加工：</b>" +
+    "<b>以下数据来自wpon，由CoonXBot加工：</b>" +
     "\n" +
     "\n" +
     "<a href='" +
@@ -222,7 +222,7 @@ const getDuJiTang = () => {
     });
 
     returnText =
-      "<b>以下数据来自博天，由XiaoMao加工：</b>" +
+      "<b>以下数据来自博天，由CoonXBot加工：</b>" +
       "\n" +
       "\n" +
       responseDuJiTang.getContentText();
@@ -250,7 +250,7 @@ const getTianGou = () => {
     );
 
     returnText =
-      "<b>以下数据来自God，由XiaoMao加工：</b>" +
+      "<b>以下数据来自God，由CoonXBot加工：</b>" +
       "\n" +
       "\n" +
       responseTianGou.getContentText();
@@ -281,7 +281,7 @@ const getYiYan = () => {
     if (200 == responseYiYan.getResponseCode()) {
       let jsonData = JSON.parse(responseYiYan.getContentText());
       returnText =
-        "<b>以下数据来自API Store，由XiaoMao加工：</b>" +
+        "<b>以下数据来自API Store，由CoonXBot加工：</b>" +
         "\n" +
         "\n" +
         jsonData.msg;
@@ -322,7 +322,7 @@ const getPhoneWhere = (phone) => {
     let jsonData = JSON.parse(responsePhone.getContentText());
 
     returnText =
-      "<b>以下数据来自Roll，由XiaoMao加工：</b>" +
+      "<b>以下数据来自Roll，由CoonXBot加工：</b>" +
       "\n" +
       "\n" +
       "手机号码：" +
@@ -357,7 +357,7 @@ const getMusic = () => {
     );
     let jsonData = JSON.parse(responseMusic.getContentText());
     returnText =
-      "<b>以下数据来自Anime，由XiaoMao加工：</b>" +
+      "<b>以下数据来自Anime，由CoonXBot加工：</b>" +
       "\n" +
       "\n" +
       "歌名：" +
@@ -415,7 +415,7 @@ const getLinkShort = (link) => {
     );
     if (JSON.parse(responseLinkShort.getContentText()).code == 0) {
       returnText =
-        "<b>以下数据来自短链，由XiaoMao加工：</b>" +
+        "<b>以下数据来自短链，由CoonXBot加工：</b>" +
         "\n" +
         "\n" +
         "<b>生成的短链接:</b>" +
@@ -456,7 +456,7 @@ const getWeatherApi = (location) => {
     let jsonData = JSON.parse(responseWeather.getContentText());
     if (jsonData.weather.length) {
       returnText =
-        "<b>以下数据来自爱思路，由XiaoMao加工：" +
+        "<b>以下数据来自爱思路，由CoonXBot加工：" +
         jsonData.city +
         "天气（数据更新时间:" +
         jsonData.date +
@@ -706,7 +706,7 @@ const getHotList = (type) => {
       });
     }
     returnText =
-      "<b>以下数据来自韩小韩，由XiaoMao加工：</b>" +
+      "<b>以下数据来自韩小韩，由CoonXBot加工：</b>" +
       "\n" +
       "\n" +
       "<b>🌟" +
@@ -962,7 +962,7 @@ const getHoroscopeList = (type) => {
       }
     }
     returnText =
-      "<b>以下数据来自韩小韩，由XiaoMao加工：</b>" +
+      "<b>以下数据来自韩小韩，由CoonXBot加工：</b>" +
       "\n" +
       "\n" +
       typeObj.name +
@@ -1023,7 +1023,7 @@ const getDouBan = (params) => {
       });
     }
     returnText =
-      "<b>以下数据来自韩小韩，由XiaoMao加工：</b>" +
+      "<b>以下数据来自韩小韩，由CoonXBot加工：</b>" +
       "\n" +
       "\n" +
       "<b>🎬豆瓣电影排行</b>" +
@@ -1079,7 +1079,7 @@ const getChatterboxUser = (useId, userJson) => {
   let textRank = ["🥇", "🥈", "🥉"];
   if (ChatterboxUserList.length) {
     ChatterboxUserList.map((el) => {
-      if (el.userName !== "Telegram" && el.userName !== "XiaoMaoBot") {
+      if (el.userName !== "Telegram" && el.userName !== "CoonXBot") {
         textHtml =
           textHtml +
           (textIndex < 4
