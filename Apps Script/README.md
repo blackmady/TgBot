@@ -1,12 +1,12 @@
-**[TgBot](https://github.com/xiaomaoJT/TgBot)**   ***https://github.com/xiaomaoJT/TgBot***  **@XiaoMao**
+**TgBot@NoneX**
 
-**[<< 回到首页](https://github.com/xiaomaoJT/TgBot)** 
+**[<< 回到首页](../README.md)**
 
 
 
 ------------
 
-MaoBot@OfficialVersion -- 正式版
+NoneXBot@OfficialVersion -- 正式版
 
-MaoBot@BetaVersion -- 测试版
+NoneXBot@BetaVersion -- 测试版
 

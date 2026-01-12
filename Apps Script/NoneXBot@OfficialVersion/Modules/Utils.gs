@@ -12,7 +12,7 @@
  */
 const getString = (key, keyApi) => {
   const apiString = key.split(keyApi)[1] || "";
-  return apiString.replace(/\s*/g, "").replace("@Xiao_MaoMao_bot", "");
+  return apiString.replace(/\s*/g, "");
 };
 
 /**
@@ -458,7 +458,7 @@ function getFilteredColumnUserIdValues(UserID, GroupID) {
       method: "sendMessage",
       chat_id: GroupID,
       text:
-        "<b>📣来自XiaoMaoBot管理员的违规提醒</b>" +
+        "<b>📣来自NoneXBot管理员的违规提醒</b>" +
         "\n" +
         "\n" +
         "<b>===========================</b>" +
@@ -467,8 +467,7 @@ function getFilteredColumnUserIdValues(UserID, GroupID) {
         "<b>" +
         payloadPostData.user_id +
         " 因连续违规3次，您已被管理员封禁（封禁时长：永久" +
-        "），申诉请私聊" +
-        "<a href='https://t.me/Xiao_MaoMao_bot'> XiaoMao机器人 </a>" +
+        "），申诉请联系管理员" +
         "</b>" +
         "\n" +
         "\n" +

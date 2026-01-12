@@ -1,28 +1,21 @@
-**[TgBot](https://github.com/xiaomaoJT/TgBot)**   ***https://github.com/xiaomaoJT/TgBot***  **@XiaoMao**
+**TgBot@NoneX**
 
-**[<< 回到首页](https://github.com/xiaomaoJT/TgBot)** 
+**[<< 回到首页](../../README.md)**
 
 
 
 ```text
- * author ： @XiaoMao
- * xiaomao组织⬇️
- * # 微信公众号 【小帽集团】
- * # Tg频道频道：https://t.me/xiaomaoJT
+ * NoneXBot 正式版
  *
  * 正式版 V1.69 - updateTime@20250613
 
  *
- * 源码开发不易，使用引用请注明出处！
- * 源码开发不易，使用引用请注明出处！
- * 源码开发不易，使用引用请注明出处！
- *
- 
+
  正式版特点：
  1、代码模块化划分
  2、数据表独立管理
  3、配置独立管理
- 
+
  功能描述：
  ❶ 超级群管功能
  ❷ 广告词/敏感词过滤/动态配置、自动删除/警告/封禁
@@ -31,7 +24,7 @@
  ❺ 关键字消息/私聊消息 自定义配置｜自动回复
  ❻ 私聊消息/群组消息 捕捉及消息私人推送
  ❼ 私聊消息/群组消息 自动存储
- 
+
  功能细则：
  入群检测｜退群检测
  入群欢迎｜退群欢送
@@ -46,8 +39,8 @@
  关键字自动回复
  消息存储
  等
- 
- 
+
+
 ```
 
 
@@ -56,10 +49,10 @@
 
 #### 🎟 Telegram Bot 快速使用教程
 
-> 1. 关注并激活[XiaoMaoBot机器人](https://t.me/Xiao_MaoMao_bot)。
-> 2. 将XiaoMaoBot机器人拉入群聊。
-> 3. 授予XiaoMaoBot机器人管理员权限。
-> 4. 至此即可自动开启XiaoMaoBot机器人所有功能。
+> 1. 关注并激活NoneXBot机器人。
+> 2. 将NoneXBot机器人拉入群聊。
+> 3. 授予NoneXBot机器人管理员权限。
+> 4. 至此即可自动开启NoneXBot机器人所有功能。
 
 ------
 
@@ -67,15 +60,9 @@
 
 #### 🎟 Telegram Bot 快速搭建教程
 
-##### 视频教程
-
-▶ [正式版部署 - 视频教程](https://www.alipan.com/s/dW2yPirBysi) ✅
-
-
-
 ##### 文字教程
 
-###### 🚗 第一步：创建\登陆谷歌账号，并打开[谷歌云端硬盘](https://drive.google.com/drive/my-drive?ths=true)
+###### 🚗 第一步：创建\登陆谷歌账号，并打开谷歌云端硬盘
 
 ```text
 1⃣️ Google账号请自行创建，此处不作详细说明～
@@ -103,16 +90,14 @@
 
 2⃣️ 如果泄漏，可以通过@BotFather进行重置。
 3⃣️ 机器人可通过 @BotFather 发送 /mybots 指令进行类似描述、头像、关于、指令等基本设定，这里不做深究
-
-更多教程可查看：https://ithelp.ithome.com.tw/articles/10245264
 ```
 
 
-###### 🚗 第三步：新建 Google 表格（[初始化数据表 介绍](https://github.com/xiaomaoJT/TgBot/blob/main/Apps%20Script/MaoBot%40OfficialVersion/DB/COURSE.md)）
+###### 🚗 第三步：新建 Google 表格（[初始化数据表 介绍](./DB/COURSE.md)）
 
 ```text
 1⃣️ 左上角新建，选择Google 表格即可。
-2⃣️ 浏览器地址栏，记下表格ID 
+2⃣️ 浏览器地址栏，记下表格ID
 ```
 
 ```javascript
@@ -131,20 +116,18 @@ https://docs.google.com/spreadsheets/d/XXXXXXX这一串就是表格IDXXXXXXXXXXX
 🚨用于「var EXECID = ""」中使用
 
 2⃣️ 初始化表格下载地址
-https://raw.githubusercontent.com/xiaomaoJT/TgBot/main/Apps%20Script/MaoBot%40OfficialVersion/DB/XiaoMaoBot_DB.xlsx
+本仓库 DB 目录下的 NoneXBot_DB.xlsx 文件
 ```
 
 ###### 🚗 第四步：创建Google Apps Script函数，完成机器人部署
 
 ```text
 1⃣️ 打开刚刚创建的Google表格，点击工具栏 扩展程序 > Apps脚本
-2⃣️ 按「Modules」目录新建gs脚本「Maobot、Params、Core、Manage、Api、Utils」
-https://github.com/xiaomaoJT/TgBot/tree/main/Apps%20Script/MaoBot%40OfficialVersion/Modules
-【⚠️根据以上文件创建，请注意『MaoBot.gs』需放首位，请注意删除网页上自带的所有代码！】
+2⃣️ 按「Modules」目录新建gs脚本「NoneXBot、Params、Core、Manage、Api、Utils」
+【⚠️根据以上文件创建，请注意『NoneXBot.gs』需放首位，请注意删除网页上自带的所有代码！】
 
 3⃣️ 完善「params.gs」中的参数「EXECID」、「BOTID」
-4⃣️ 私聊XiaoMaoBot，回复/myid ，获取个人ID，完善「params.gs」中参数「KingId」
-https://t.me/Xiao_MaoMao_bot
+4⃣️ 私聊NoneXBot，回复/myid ，获取个人ID，完善「params.gs」中参数「KingId」
 
 5⃣️ 完善「params.gs」中的参数「botIdAlone」
 56698908989:xxxxxxxx_xxxxxxxx_xxxxxxxxxxxx
@@ -176,8 +159,6 @@ https://api.telegram.org/bot 你的tg机器人Token /setWebhook?url=你的web应
 //返回下面内容，则tg机器人Token失效，请通过 @BotFather 进行重置，然后再次执行第四步 重新部署
 {"ok":false,"error_code":401,"description":"Unauthorized"}
 
-源码开发不易，使用引用请注明出处！遇到问题欢迎留言～
-
 ⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️
 
 请注意，以上激活状态仅代表gas WEB部署完成，并不代表可完整运行。
@@ -196,10 +177,10 @@ https://api.telegram.org/bot 你的tg机器人Token /setWebhook?url=你的web应
 
 🚨代码错误运行排查
 1、打开Google Apps Script
-2、选中 MaoBot.gs 文件
+2、选中 NoneXBot.gs 文件
 3、注释代码 第52行 ➡️ return; 改为 // return;
 4、运行代码
-5、查看报错排错 或 提供报错截图反馈XiaoMao群聊
+5、查看报错排错
 ```
 
 ------
@@ -216,11 +197,11 @@ https://api.telegram.org/bot 你的tg机器人Token /setWebhook?url=你的web应
 >
 > 新增私人消息推送服务，涉及源码顶部参数 **KingId 、 KingType 、KingInfo**
 >
-> KingID可通过私聊 [XiaoMao机器人](https://t.me/Xiao_MaoMao_bot) 回复 **/myid** 获取
+> KingID可通过私聊 NoneXBot 回复 **/myid** 获取
 
 ```javascript
 私人消息推送服务，即会将机器人采集的指定内容实时推送给服务所有者或指定人。
-当前消息详情支持 表情、图片、视频、文件、音频 五种类型消息，其他类型消息只推送消息内容。 
+当前消息详情支持 表情、图片、视频、文件、音频 五种类型消息，其他类型消息只推送消息内容。
 
 // 取需要推送的主人 TG 的 chat_id
 var KingId = "";
@@ -238,7 +219,7 @@ var KingInfo = 1;
 
 🍄🍄🍄🍄🍄🍄🍄🍄🍄🍄🍄🍄🍄🍄
 
-XiaoMaoBot捕捉到用户讯息
+NoneXBot捕捉到用户讯息
 
 📝 简要内容：[文本消息] XXXX
 🎎 原始用户：XXXX
@@ -256,9 +237,7 @@ XiaoMaoBot捕捉到用户讯息
 >
 >**Bot消息主动回复 - 私人消息推送功能升级补充项** 更新日期[20230621] 版本 **@Beta4.4-417**
 >
->[**部署图解**](https://github.com/xiaomaoJT/TgBot/tree/main/Apps%20Script/配置图解)
->
->以下特性仅适用于开启私人消息推送服务后的MaoBot。
+>以下特性仅适用于开启私人消息推送服务后的NoneXBot。
 >
 >------
 >
@@ -266,7 +245,7 @@ XiaoMaoBot捕捉到用户讯息
 >
 >1、主动回复功能仅适用于Bot主人，即KingId所属者。
 >
->2、主动回复功能仅可通过部署后的MaoBot私聊窗口进行回复。
+>2、主动回复功能仅可通过部署后的NoneXBot私聊窗口进行回复。
 >
 >3、版本@Beta4.4-417 - 当前版本仅支持主动回复文本消息。
 >
@@ -276,7 +255,7 @@ XiaoMaoBot捕捉到用户讯息
 >
 >**使用教程：**
 >
->通过部署后的私人MaoBot聊天框，引用MaoBot所推送的【私聊】或【群聊】消息，通过私有指令 **/reply + 主动回复内容** 来激活主动回复功能。
+>通过部署后的私人NoneXBot聊天框，引用NoneXBot所推送的【私聊】或【群聊】消息，通过私有指令 **/reply + 主动回复内容** 来激活主动回复功能。
 >
 >**私有指令：**
 >
@@ -296,7 +275,7 @@ XiaoMaoBot捕捉到用户讯息
 >
 >------
 >
->**新特性补充-1.3** 
+>**新特性补充-1.3**
 >
 >群管功能：封禁用户、解封用户 ；更新日期[**20250508**] 版本 ***V1.33***
 >
@@ -398,7 +377,7 @@ XiaoMaoBot捕捉到用户讯息
 >
 > 【敏感拦截】/sensitiveword + 敏感词
 
-> 
+>
 
 ------
 
@@ -419,6 +398,5 @@ XiaoMaoBot捕捉到用户讯息
 > 2、ban算法优化，针对「群聊类型」主动封禁操作，将自动移除封禁用户24小时内所有发言。
 >
 > 3、自**更新日期[20250613]版本号V1.69**起，敏感词拦截后机器人提示消息支持自动延迟删除。
-
 
 

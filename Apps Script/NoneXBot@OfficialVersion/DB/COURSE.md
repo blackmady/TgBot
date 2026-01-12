@@ -1,6 +1,6 @@
-**[TgBot](https://github.com/xiaomaoJT/TgBot)**   ***https://github.com/xiaomaoJT/TgBot***  **@XiaoMao**
+**TgBot@NoneX**
 
-**[<< 回到首页](https://github.com/xiaomaoJT/TgBot)** 
+**[<< 回到首页](../../../README.md)**
 
 
 
@@ -9,7 +9,7 @@
 ```text
 初始化数据表
 1、新建Google表格
-2、选择「文件」-「导入」-「上传本地文件XiaoMaoBot_DB.xlsx」-「替换电子表格」-「导入数据」
+2、选择「文件」-「导入」-「上传本地文件NoneXBot_DB.xlsx」-「替换电子表格」-「导入数据」
 
 数据表结构介绍
 · db_telegram -- 主体储存表
@@ -95,8 +95,6 @@ MarkdownV2格式【官方示例：https://core.telegram.org/bots/api#markdownv2-
 
 ###### 🎲 内容块 - 必填
 
- **[文本格式响应逻辑测试代码](https://raw.githubusercontent.com/xiaomaoJT/TgBot/main/Apps%20Script/BotTest/parseTextTest.gs)**
-
 > 理论上，内容块支持无限多个，不同内容块将分开消息体连续发送，建议单内容块文本字符数控制在1024字以内
 
 > ⚠️内容块文本请严格按照官方格式要求进行填写，填写逻辑错误将无法响应！！
@@ -107,11 +105,11 @@ MarkdownV2格式【官方示例：https://core.telegram.org/bots/api#markdownv2-
 
 > 理论上，IDs支持无限多个，均为全数字
 
->  群组ID带有 - 号 
+>  群组ID带有 - 号
 >
->  管理员ID可私聊@Xiao_MaoMao_bot 回复【/myid】获取
+>  管理员ID可私聊Bot回复【/myid】获取
 >
->  (管理员ID无需填写，由系统自动获取群管)「见 **新特性补充-1.4**」
+>  (管理员ID无需填写，由系统自动获取群管)
 
 ##### 🧩 基础表结构
 

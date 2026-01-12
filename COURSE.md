@@ -1,31 +1,20 @@
-**[TgBot](https://github.com/xiaomaoJT/TgBot)**   ***https://github.com/xiaomaoJT/TgBot***  **@XiaoMao**
+**TgBot@NoneX**
 
-**[<< 回到首页](https://github.com/xiaomaoJT/TgBot)** 
+**[<< 回到首页](./README.md)**
 
 
 
 ```js
 /**
- * author ： @XiaoMao
- * # 小版本更新请查看更新日志 ｜ 或加入xiaomao组织⬇️
- * # 微信公众号 【小帽集团】
- * # XiaoMao · Tg频道频道：https://t.me/xiaomaoJT
- *
- * 测试版 - 已停止维护 - 建议移步正式版
- * 测试版 - 已停止维护 - 建议移步正式版
  * 测试版 - 已停止维护 - 建议移步正式版
  * 测试版 - 已停止维护 - 建议移步正式版
  * 测试版 - 已停止维护 - 建议移步正式版
  *
  * Google App Script
  * 用于执行tg机器人功能
- * 功能描述：❶ 超级群管功能❷ 广告词/敏感词过滤、自动删除/警告❸ 多样化接口查询、XiaoMao数据加工❹ 自定义聊天窗快捷键盘/消息跟随按钮❺ 关键字消息/私聊消息 自动回复❻ 私聊消息/群组消息 捕捉及消息私人推送❼ 私聊消息/群组消息 自动存储
- * 
- * 功能细则：入群检测、退群检测、入群欢迎、退群欢送、超级群管功能、用户封禁、用户解封、用户禁言、广告词敏感词拦截及自动删除、chatGPT查询、消息私人推送、BOT消息主动回复、自动接口查询及数据加工、自定义键盘、私聊及自动回复、关键字自动回复、消息存储等功能
+ * 功能描述：❶ 超级群管功能❷ 广告词/敏感词过滤、自动删除/警告❸ 多样化接口查询、数据加工❹ 自定义聊天窗快捷键盘/消息跟随按钮❺ 关键字消息/私聊消息 自动回复❻ 私聊消息/群组消息 捕捉及消息私人推送❼ 私聊消息/群组消息 自动存储
  *
- * 源码开发不易，使用引用请注明出处！
- * 源码开发不易，使用引用请注明出处！
- * 源码开发不易，使用引用请注明出处！
+ * 功能细则：入群检测、退群检测、入群欢迎、退群欢送、超级群管功能、用户封禁、用户解封、用户禁言、广告词敏感词拦截及自动删除、chatGPT查询、消息私人推送、BOT消息主动回复、自动接口查询及数据加工、自定义键盘、私聊及自动回复、关键字自动回复、消息存储等功能
  */
 ```
 
@@ -33,28 +22,9 @@
 
 ------------
 
-#### 🎟 Telegram Bot 快速使用教程
+#### 🎟 Telegram Bot 搭建教程
 
-> 1. 关注并激活[XiaoMaoBot机器人](https://t.me/Xiao_MaoMao_bot)。
-> 2. 将XiaoMaoBot机器人拉入群聊。
-> 3. 授予XiaoMaoBot机器人管理员权限。
-> 4. 至此即可自动开启XiaoMaoBot机器人所有功能。
-
-------
-
-------
-
-
-
-#### <span id="couse">🎟 Telegram Bot 搭建教程</span>
-
-> ##### ⏺️ 视频教程地址：https://www.alipan.com/s/z21rrmknNYZ
->
-> *- 视频录制特别鸣谢大佬**@BFJWR***
-
-> 轻松上手，带你免费打造属于自己的telegram机器人
->
-> [三分钟免费注册外区Apple ID 教程](https://mp.weixin.qq.com/s/YzYsF9QyHZVJK9P7bsrURQ)
+> ##### ⏺️ 轻松上手，带你免费打造属于自己的telegram机器人
 
 ###### 🚗 第一步：创建\登陆谷歌账号，并打开[谷歌云端硬盘](https://drive.google.com/drive/my-drive?ths=true)
 
@@ -68,7 +38,7 @@
 
 ```text
 1⃣️ 左上角新建，选择Google 表格即可。
-2⃣️ 浏览器地址栏，记下表格ID 
+2⃣️ 浏览器地址栏，记下表格ID
 ```
 
 ```javascript
@@ -105,19 +75,15 @@ https://docs.google.com/spreadsheets/d/XXXXXXX这一串就是表格IDXXXXXXXXXXX
 1⃣️ 机器人token很重要，需记下来❕
 2⃣️ 如果泄漏，可以通过@BotFather进行重置。
 3⃣️ 机器人可通过 @BotFather 发送 /mybots 指令进行类似描述、头像、关于、指令等基本设定，这里不做深究
-
-更多教程可查看：https://ithelp.ithome.com.tw/articles/10245264
 ```
 
 ###### 🚗 第四步：创建Google Apps Script函数，完成机器人部署
 
-> [MaoBot.gs 代码](https://raw.githubusercontent.com/xiaomaoJT/TgBot/main/Apps%20Script/MaoBot.gs/maoBot.gs)
->
-> [部署图解](https://github.com/xiaomaoJT/TgBot/tree/main/Apps%20Script/配置图解)
+> [部署图解](./Apps%20Script/配置图解)
 
 ```text
 1⃣️ 打开刚刚创建的Google表格，点击工具栏 扩展程序 > Apps脚本
-2⃣️ 复制maoBot.gs代码，⚠️并全部覆盖粘贴到脚本内【⚠️请注意删除网页上自带的所有代码！】
+2⃣️ 复制代码，⚠️并全部覆盖粘贴到脚本内【⚠️请注意删除网页上自带的所有代码！】
 3⃣️ 完善EXECID - 谷歌表格ID；在引号内填入自己的谷歌表格ID
 4⃣️ 完善EXECNAME - 谷歌表格 工作表名；在引号内填入自己的谷歌表格工作表名
 5⃣️ 完善BOTID - tg机器人Token；在引号内填入自己的tg机器人Token
@@ -145,8 +111,6 @@ https://api.telegram.org/bot 你的tg机器人Token /setWebhook?url=你的web应
 
 //返回下面内容，则tg机器人Token失效，请通过 @BotFather 进行重置，然后再次执行第四步 重新部署
 {"ok":false,"error_code":401,"description":"Unauthorized"}
-
-源码开发不易，使用引用请注明出处！遇到问题欢迎留言～
 
 ⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️
 
@@ -179,11 +143,11 @@ https://api.telegram.org/bot 你的tg机器人Token /setWebhook?url=你的web应
 >
 > 新增私人消息推送服务，涉及源码顶部参数 **KingId 、 KingType 、KingInfo**
 >
-> KingID可通过私聊 [XiaoMao机器人](https://t.me/Xiao_MaoMao_bot) 回复 **/myid** 获取
+> KingID可通过私聊机器人回复 **/myid** 获取
 
 ```javascript
 私人消息推送服务，即会将机器人采集的指定内容实时推送给服务所有者或指定人。
-当前消息详情支持 表情、图片、视频、文件、音频 五种类型消息，其他类型消息只推送消息内容。 
+当前消息详情支持 表情、图片、视频、文件、音频 五种类型消息，其他类型消息只推送消息内容。
 
 // 取需要推送的主人 TG 的 chat_id
 var KingId = "";
@@ -201,7 +165,7 @@ var KingInfo = 1;
 
 🍄🍄🍄🍄🍄🍄🍄🍄🍄🍄🍄🍄🍄🍄
 
-XiaoMaoBot捕捉到用户讯息
+NoneXBot捕捉到用户讯息
 
 📝 简要内容：[文本消息] XXXX
 🎎 原始用户：XXXX
@@ -217,9 +181,9 @@ XiaoMaoBot捕捉到用户讯息
 >
 >**Bot消息主动回复 - 私人消息推送功能升级补充项** 更新日期[20230621] 版本 **@Beta4.4-417**
 >
->[**部署图解**](https://github.com/xiaomaoJT/TgBot/tree/main/Apps%20Script/配置图解)
+>[**部署图解**](./Apps%20Script/配置图解)
 >
->以下特性仅适用于开启私人消息推送服务后的MaoBot。
+>以下特性仅适用于开启私人消息推送服务后的Bot。
 >
 >------
 >
@@ -227,7 +191,7 @@ XiaoMaoBot捕捉到用户讯息
 >
 >1、主动回复功能仅适用于Bot主人，即KingId所属者。
 >
->2、主动回复功能仅可通过部署后的MaoBot私聊窗口进行回复。
+>2、主动回复功能仅可通过部署后的Bot私聊窗口进行回复。
 >
 >3、版本@Beta4.4-417 - 当前版本仅支持主动回复文本消息。
 >
@@ -237,7 +201,7 @@ XiaoMaoBot捕捉到用户讯息
 >
 >**使用教程：**
 >
->通过部署后的私人MaoBot聊天框，引用MaoBot所推送的【私聊】或【群聊】消息，通过私有指令 **/reply + 主动回复内容** 来激活主动回复功能。
+>通过部署后的私人Bot聊天框，引用Bot所推送的【私聊】或【群聊】消息，通过私有指令 **/reply + 主动回复内容** 来激活主动回复功能。
 >
 >**私有指令：**
 >
@@ -257,7 +221,7 @@ XiaoMaoBot捕捉到用户讯息
 >
 >------
 >
->**新特性补充-1.3** 
+>**新特性补充-1.3**
 >
 >群管功能：封禁用户、解封用户 ；更新日期[20230628] 版本 **@Beta4.4-434**
 >

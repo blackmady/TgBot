@@ -1,14 +1,14 @@
-#### 🎟 XiaoMaoBot 正式版源码解析
+#### 🎟 NoneXBot 正式版源码解析
 
 
 
 ##### 目录代码结构
 
-- MaoBot@OfficialVersion -- 正式版目录
+- NoneXBot@OfficialVersion -- 正式版目录
   - DB -- 表格数据库
-    - XiaoMaoBot_DB.xlsx -- 数据库初始化表格
+    - NoneXBot_DB.xlsx -- 数据库初始化表格
   - Modules -- 模块化代码
-    - MaoBot.gs -- 主体响应脚本
+    - NoneXBot.gs -- 主体响应脚本
     - Params.gs -- 参数配置脚本
     - Core.gs -- 核心逻辑脚本
     - Manage.gs -- 群管逻辑脚本
@@ -22,7 +22,7 @@
 ```text
 初始化数据表
 1、新建Google表格
-2、选择「文件」-「导入」-「上传本地文件XiaoMaoBot_DB.xlsx」-「替换电子表格」-「导入数据」
+2、选择「文件」-「导入」-「上传本地文件NoneXBot_DB.xlsx」-「替换电子表格」-「导入数据」
 
 数据表结构介绍
 · db_telegram -- 主体储存表
@@ -45,13 +45,13 @@
 
 ##### 🎇 Modules模块代码
 
-###### 部署时请按目录结构顺序放置模块代码！！「MaoBot.gs」务必放置于第一位！！！
+###### 部署时请按目录结构顺序放置模块代码！！「NoneXBot.gs」务必放置于第一位！！！
 
 ###### 仅标注「 ✅ 」代码需要填写
 
 
 
-**「MaoBot.gs」**
+**「NoneXBot.gs」**
 
 ```text
 主体响应脚本
